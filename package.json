@@ -1,0 +1,37 @@
+{
+  "name": "vue3-auth-demo",
+  "version": "1.0.0",
+  "description": "Vue3前端登录注册页面",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc && vite build",
+    "preview": "vite preview",
+    "type-check": "vue-tsc --noEmit",
+    "optimize:images": "node scripts/optimize-images.js",
+    "optimize:fonts": "node scripts/optimize-fonts.js",
+    "optimize:all": "npm run optimize:images && npm run optimize:fonts"
+  },
+  "dependencies": {
+    "@pixi/app": "^6.5.10",
+    "@pixi/core": "^6.5.10",
+    "@pixi/interaction": "^6.5.10",
+    "@pixi/loaders": "^6.5.10",
+    "@pixi/ticker": "^6.5.10",
+    "axios": "^1.13.1",
+    "marked": "^17.0.0",
+    "pixi-live2d-display": "^0.4.0",
+    "vue": "^3.5.22",
+    "vue-router": "^4.6.3",
+    "vue-virtual-scroller": "^2.0.0-beta.8"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "autoprefixer": "^10.4.22",
+    "terser": "^5.44.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12",
+    "vite-plugin-static-copy": "^3.1.4",
+    "vue-tsc": "^3.1.2"
+  }
+}

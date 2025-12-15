@@ -1,0 +1,57 @@
+# NPM包忽略文件（排除打包）
+
+# 源代码（只发布构建产物）
+src/
+public/
+l2d/
+
+# 配置文件
+vite.config.ts
+tsconfig.json
+tsconfig.node.json
+.env.*
+.mcp.json
+frpc.toml
+
+# 文档（开发文档不需要发布）
+docs/设计需求文档.md
+docs/快速开始.md
+docs/使用说明.md
+docs/README.md
+
+# 证书和脚本
+.cert/
+generate-cert.ps1
+generate-cert.sh
+
+# Git相关
+.git/
+.gitignore
+.gitattributes
+
+# IDE和编辑器
+.vscode/
+.idea/
+*.sublime-*
+
+# 测试文件
+*.test.ts
+*.spec.ts
+__tests__/
+test/
+tests/
+coverage/
+
+# 临时文件
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Node模块
+node_modules/
+
+# 其他开发工具
+.codebuddy/
+json/
